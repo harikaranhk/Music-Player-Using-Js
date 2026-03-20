@@ -1,0 +1,100 @@
+main {
+    margin-top: 0%;
+}
+
+.hero {
+    height: 660px;
+    width: 100%;
+    border-top: 1px solid white;
+    color: white;
+}
+
+.hero .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+}
+
+.hero .hero-badge {
+    height: 50px;
+    width: 250px;
+    border: 1px solid;
+    margin-top: 20px;
+    text-align: center;
+    padding: 10px;
+    color: rgb(239, 229, 229);
+    background-color: rgb(20, 14, 14);
+
+}
+
+.hero .hero-visual {
+    position: relative;
+   
+
+    .price-card {
+        background-color: #1a1815;
+        border: 1px solid #2a2622;
+        padding: 40px;
+        position: relative;
+        margin-top: 30px;
+        margin-right: -70px;
+
+        .price-header{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 32px;
+        }
+
+        .price-main {
+            margin-bottom: 32px;
+        }
+
+        .price-value {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 64px;
+            color: #f5f0e8;
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .price-value .currency {
+            font-size: 32px;
+            color: #d4a84b;
+            vertical-align: top;
+        }
+
+        .price-metals {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            padding-top: 32px;
+            border-top: 1px solid
+        }
+
+        .metal-item {
+            padding: 20px;
+            background:  #1a1815;
+            border: 1px solid #2a2622;
+            transition: all 0.3s ease;
+        }
+
+
+    }
+}    
+.hero .hero-stats{
+    height: 200px;
+    width: 110%;
+    border: 1px none;
+    margin-top: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+    .stat-value{
+        font-size: 40px;
+        margin-left: 20px;
+    }
+}
+  

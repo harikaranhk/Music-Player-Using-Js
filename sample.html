@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+   <title>Simple Music Player</title>
+
+   <link rel="icon" href="images.png" type="image/x-icon">
+   <link rel="stylesheet" type="text/css" href="news.css">
+
+   <link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+   <div class="player">
+
+      <div class="details">
+         <div class="now-playing">PLAYING x OF y</div>
+         <div class="track-art"></div>
+         <div class="track-name">Track Name</div>
+         <div class="track-artist">Track Artist</div>
+      </div>
+
+      <div class="play-container">
+         <div class="library">
+            <h2>Playlist</h2>
+            <ul id="music-list"></ul>
+         </div>
+      </div>
+
+      <div class="buttons">
+         <div class="prev-track" onclick="prevTrack()">
+            <i class="fa fa-step-backward"></i>
+         </div>
+
+         <div class="playpause-track" onclick="playpauseTrack()">
+            <i class="fa fa-play"></i>
+         </div>
+
+         <div class="next-track" onclick="nextTrack()">
+            <i class="fa fa-step-forward"></i>
+         </div>
+      </div>
+
+      <div class="slider_container">
+         <div class="current-time">00:00</div>
+
+         <input type="range" min="1" max="100" value="0"
+            class="seek_slider" onchange="seekTo()">
+
+         <div class="total-duration">00:00</div>
+      </div>
+
+   </div>
+
+   <script src="sample.js"></script>
+
+</body>
+</html>
